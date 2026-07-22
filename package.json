@@ -57,7 +57,7 @@
     ]
   },
   "dependencies": {
-    "effect": "beta",
+    "effect": "4.0.0-beta.99",
     "typebox": "^1.1.24",
     "xstate": "^5.32.1"
   },
